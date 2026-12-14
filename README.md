@@ -86,7 +86,7 @@ docker compose down
 | Gün | Modül | LAB / Demo / Capstone | Konu | Süre (dk) |
 |---|---|---|---|---:|
 | 1 | M01 | [LAB 01 — Banking Transaction Network Modeling](labs/day01/lab01_graph_fundamentals.ipynb) · [Instructor Guide](labs/day01/lab01_graph_fundamentals_instructor.md) | Graph representation, BFS, DFS | 80 |
-| 1 | M02 | LAB 02 — Banking Technology Investment Optimization | 0/1 Knapsack, Memoization, Tabulation | 80 |
+| 1 | M02 | [LAB 02 — Banking Technology Investment Optimization](labs/day01/lab02_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab02_dynamic_programming_instructor.md) | 0/1 Knapsack, Memoization, Tabulation | 80 |
 | 1 | M03 | LAB 03 — Banking Data Pipeline Dependency Optimization | DAG, Topological Sort, Critical Path | 85 |
 | 1 | M04 | LAB 04 — Hierarchical Credit Risk Aggregation | Tree DP, Risk Aggregation | 80 |
 | 2 | M05 | LAB 05 — Financial Payment Network Optimization | BFS, Dijkstra, Bellman-Ford | 75 |
