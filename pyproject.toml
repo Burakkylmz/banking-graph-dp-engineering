@@ -1,0 +1,21 @@
+[project]
+name = "banking-graph-dp-engineering"
+version = "0.1.0"
+description = "Hands-on graph algorithms, dynamic programming, and optimization engineering for banking systems."
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "jupyterlab",
+    "ipykernel",
+    "networkx",
+    "numpy",
+    "pandas",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "nbclient",
+    "nbformat",
+]
