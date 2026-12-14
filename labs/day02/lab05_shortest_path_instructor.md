@@ -93,11 +93,11 @@ Fee değişikliğinde eski optimumun neden değiştiğini açıklatın. Channel 
 | Algorithm | Selection | Time | Extra space |
 |---|---|---|---|
 | BFS | Unweighted / equal positive edge weights | O(V+E) | O(V), existing adjacency excluded |
-| Dijkstra | Nonnegative weights, binary heap | O(V+E log(E+1)); simple graph için O((V+E) log V) (V≥2) | O(V+E), lazy heap entries |
+| Dijkstra | Nonnegative weights, binary heap | O((V+E) log(V+1)); simple graph, single/multi-source | O(V+E), lazy heap entries |
 | Bellman-Ford | Signed weights; reachable negative cycle propagation | O(VE+V+E) (initialization, extra pass, reachability dahil) | O(V+E), local adjacency included |
 | DAG shortest path (LAB 03) | DAG, signed edge allowed | O(V+E) | O(V), graph/order input excluded |
 
-Bellman-Ford in-place relaxation ve early stop worst-case bound'u değiştirmez. Negative cycle seed ve downstream BFS O(V+E). Dijkstra'da heap push sayısı edge relaxation ile sınırlıdır; stale entry overhead'i vardır. Multi-source için başlangıç heap construction O(V). Complexity tabloları ölçülmüş performans benchmark'ı değildir. LAB 10 performans mühendisliğini ayrıca ele alır. DAG shortest path LAB 03'te implement edildi; burada yalnızca algoritma seçimi açısından hatırlatılır.
+Bellman-Ford in-place relaxation ve early stop worst-case bound'u değiştirmez. Negative cycle seed ve downstream BFS O(V+E). Dijkstra'da heap push sayısı edge relaxation ile sınırlıdır; stale entry overhead'i vardır. Multi-source için en fazla V başlangıç entry'si heap'e eklenir; heap construction O(V), toplam heap push/pop sayısı O(V+E). Simple graph'ta heap size O(V+E), log(V+E+1)=O(log(V+1)). Complexity tabloları ölçülmüş performans benchmark'ı değildir. LAB 10 performans mühendisliğini ayrıca ele alır. DAG shortest path LAB 03'te implement edildi; burada yalnızca algoritma seçimi açısından hatırlatılır.
 
 ## 8. Verification & scope boundary
 
