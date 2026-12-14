@@ -88,7 +88,7 @@ docker compose down
 | 1 | M01 | [LAB 01 — Banking Transaction Network Modeling](labs/day01/lab01_graph_fundamentals.ipynb) · [Instructor Guide](labs/day01/lab01_graph_fundamentals_instructor.md) | Graph representation, BFS, DFS | 65 |
 | 1 | M02 | [LAB 02 — Banking Technology Investment Optimization](labs/day01/lab02_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab02_dynamic_programming_instructor.md) | 0/1 Knapsack, Memoization, Tabulation | 65 |
 | 1 | M03 | [LAB 03 — Banking Data Pipeline Dependency Optimization](labs/day01/lab03_dag_dependency_optimization.ipynb) · [Instructor Guide](labs/day01/lab03_dag_dependency_optimization_instructor.md) | DAG, Kahn/DFS, Critical Path, min/max cost, Path Counting | 90 |
-| 1 | M04 | LAB 04 — Hierarchical Credit Risk Aggregation & Rerooting DP | Subtree DP, Risk Aggregation, Rerooting, Diameter, MIS, Tree Knapsack | 95 |
+| 1 | M04 | [LAB 04 — Hierarchical Credit Risk Aggregation & Rerooting DP](labs/day01/lab04_tree_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab04_tree_dynamic_programming_instructor.md) | Subtree DP, Risk Aggregation, Rerooting, Diameter, MIS, Tree Knapsack | 95 |
 | 2 | M05 | LAB 05 — Financial Payment Network Optimization | BFS, Dijkstra, Bellman-Ford | 65 |
 | 2 | M06 | LAB 06 — Hop-Constrained Payment Routing | Graph State DP, Hop-Constrained DP | 65 |
 | 2 | M07 | LAB 07 — Multi-Constraint Payment Routing | Multi-Dimensional DP, Dominance Pruning | 95 |
