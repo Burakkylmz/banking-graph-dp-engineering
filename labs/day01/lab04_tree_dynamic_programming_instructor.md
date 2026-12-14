@@ -47,7 +47,7 @@ Bottom-up: Size(u)=1+ΣSize(v); Down(u)=Σ(Down(v)+Size(v)). İlk root için Cos
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Sum of hops | 14 | 16 | 14 | 22 | 22 | 16 | 22 | 22 |
 
-A ve C optimal, tie geçerlidir. B için Cost(B)=14+8−2×3=16. C için Cost(C)=14+8−2×4=14. BFS'i her root için ayrı çalıştırmak O(V²) tree time; rerooting iki pass ile bütün adayları hesaplar. Bu fark complexity'dir, ölçülmüş speedup değildir.
+A ve C optimal, tie geçerlidir. Bu objective graph median (minimum toplam mesafe) problemidir; graph center (minimum maksimum mesafe) ile aynı objective değildir. B için Cost(B)=14+8−2×3=16. C için Cost(C)=14+8−2×4=14. BFS'i her root için ayrı çalıştırmak O(V²) tree time; rerooting iki pass ile bütün adayları hesaplar. Bu fark complexity'dir, ölçülmüş speedup değildir.
 
 **Experiment:** H→I ile branch'i uzatın, merkez değişimini tahmin edin. Başlangıç root'u G seçildiğinde bütün Cost değerleri aynı olmalıdır. Optional weighted modelde her edge'in w ağırlığı sabit, toplamsal ve nonnegative distance olarak tanımlanır; transition Cost(v)=Cost(u)+w(u,v)(N−2Size(v)). Bu extension burada ayrı implementasyon değildir.
 
@@ -88,7 +88,7 @@ F(u,b)=u seçilmişken subtree içinde tam b cost ile en yüksek value. Base F(u
 | Budget 12 | 29 | 12 |
 | Root cost 4, budget 9 | 16 | 9 |
 
-Budget 9 optimum R,A,B,A1; parent constraint ve sibling competition açıkça gösterilir. 0–14 budget için exhaustive subset oracle; cost, reconstructed objective, duplicate ve parent prerequisite kontrolleri. Parent maliyetindeki artış başka bir portföyü optimal yapabilir. Positive cost varsayımı child skip=0 ile selected child state'in ayrımını sağlar. Dense merge O(V·B²+V·B) time (B≥1 için O(V·B²)); O(V·(B+1)) state ve split metadata (toplam child sayısı V−1), reconstruction O(V) time. Numeric budget büyüdükçe pseudo-polynomial state artışı; gerçek portföy risk, bağımlılık DAG'ı ve belirsiz fayda farklı model gerektirir.
+Budget 9 optimum R,A,B,A1; parent constraint ve sibling competition açıkça gösterilir. 0–14 budget için exhaustive subset oracle; cost, reconstructed objective, duplicate ve parent prerequisite kontrolleri. Parent maliyetindeki artış başka bir portföyü optimal yapabilir. Positive cost varsayımı child skip=0 ile selected child state'in ayrımını sağlar. Dense merge O(V·B²+V·B) time (B≥1 için O(V·B²)); O(V·(B+1)) state ve split metadata (toplam child sayısı V−1), root budget seçimi O(B+1), trace reconstruction O(V) time; ikisi birlikte O(V+B+1). Numeric budget büyüdükçe pseudo-polynomial state artışı; gerçek portföy risk, bağımlılık DAG'ı ve belirsiz fayda farklı model gerektirir.
 
 ## 7. Engineering discussion & verification
 
