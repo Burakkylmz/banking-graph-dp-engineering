@@ -92,7 +92,7 @@ docker compose down
 | 2 | M05 | [LAB 05 — Financial Payment Network Optimization](labs/day02/lab05_shortest_path.ipynb) · [Instructor Guide](labs/day02/lab05_shortest_path_instructor.md) | BFS, Dijkstra, Bellman-Ford | 65 |
 | 2 | M06 | [LAB 06 — Hop-Constrained Payment Routing](labs/day02/lab06_hop_constrained_routing.ipynb) · [Instructor Guide](labs/day02/lab06_hop_constrained_routing_instructor.md) | Graph State DP, Hop-Constrained DP | 65 |
 | 2 | M07 | [LAB 07 — Multi-Constraint Payment Routing](labs/day02/lab07_multi_constraint_routing.ipynb) · [Instructor Guide](labs/day02/lab07_multi_constraint_routing_instructor.md) | Multi-Dimensional DP, Dominance Pruning | 95 |
-| 2 | M08 | LAB 08 — ATM Cash Replenishment & Hamiltonian Path | Bitmask DP, Hamiltonian Path, Held-Karp | 90 |
+| 2 | M08 | [LAB 08 — ATM Cash Replenishment & Hamiltonian Path](labs/day02/lab08_bitmask_dynamic_programming.ipynb) · [Instructor Guide](labs/day02/lab08_bitmask_dynamic_programming_instructor.md) | Bitmask DP, Hamiltonian Path, Held-Karp | 90 |
 | 3 | M09 | LAB 09 — AML Transaction Network Analysis & SCC DP | SCC, Condensation Graph, DAG DP | 75 |
 | 3 | M10 | LAB 10 — Advanced Graph DP & Performance Engineering | Functional Graph, Cycle + Tree DP, LCA, Multi-Source DP, Profiling | 100 |
 | 3 | M11 | DEMO 01 — Graph-Based Banking Feature Engineering & Recommendation | Graph Features, Temporal Leakage, Recommendation | 55 |
