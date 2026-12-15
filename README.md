@@ -91,7 +91,7 @@ docker compose down
 | 1 | M04 | [LAB 04 — Hierarchical Credit Risk Aggregation & Rerooting DP](labs/day01/lab04_tree_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab04_tree_dynamic_programming_instructor.md) | Subtree DP, Risk Aggregation, Rerooting, Diameter, MIS, Tree Knapsack | 95 |
 | 2 | M05 | [LAB 05 — Financial Payment Network Optimization](labs/day02/lab05_shortest_path.ipynb) · [Instructor Guide](labs/day02/lab05_shortest_path_instructor.md) | BFS, Dijkstra, Bellman-Ford | 65 |
 | 2 | M06 | [LAB 06 — Hop-Constrained Payment Routing](labs/day02/lab06_hop_constrained_routing.ipynb) · [Instructor Guide](labs/day02/lab06_hop_constrained_routing_instructor.md) | Graph State DP, Hop-Constrained DP | 65 |
-| 2 | M07 | LAB 07 — Multi-Constraint Payment Routing | Multi-Dimensional DP, Dominance Pruning | 95 |
+| 2 | M07 | [LAB 07 — Multi-Constraint Payment Routing](labs/day02/lab07_multi_constraint_routing.ipynb) · [Instructor Guide](labs/day02/lab07_multi_constraint_routing_instructor.md) | Multi-Dimensional DP, Dominance Pruning | 95 |
 | 2 | M08 | LAB 08 — ATM Cash Replenishment & Hamiltonian Path | Bitmask DP, Hamiltonian Path, Held-Karp | 90 |
 | 3 | M09 | LAB 09 — AML Transaction Network Analysis & SCC DP | SCC, Condensation Graph, DAG DP | 75 |
 | 3 | M10 | LAB 10 — Advanced Graph DP & Performance Engineering | Functional Graph, Cycle + Tree DP, LCA, Multi-Source DP, Profiling | 100 |
