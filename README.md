@@ -1,27 +1,8 @@
-# Banking Graph & DP Engineering
+# Graph & DP Engineering
 
 **Graph-Based Problem Solving & Optimization Engineering for Banking**
 
 Bankacılık senaryoları üzerinden Graph Algorithms, Dynamic Programming (DP) ve optimizasyon mühendisliğini ele alan üç günlük Guided Hands-On eğitim projesidir.
-
-Amaç, algoritmaları ezberlemek değil; iş problemlerini matematiksel olarak modellemek, doğru algoritmayı seçmek, sonuçları doğrulamak ve performans ile ölçeklenebilirlik arasındaki trade-off'ları değerlendirmektir.
-
-> Geliştirme devam ediyor. Aşağıdaki LAB, Demo ve Capstone listesi planlanan eğitim kapsamını gösterir. Notebook bağlantıları, materyaller hazırlandıkça eklenecektir.
-
-## Öğrenme hedefleri
-
-- Bankacılık problemlerini graph, state, transition ve constraint modellerine dönüştürmek.
-- Graph representation, traversal, shortest path, DAG ve SCC algoritmalarını değerlendirmek.
-- Knapsack, Tree DP, Hop-Constrained DP, Multi-Dimensional DP ve Bitmask DP ile optimizasyon problemleri çözmek.
-- Algoritmik doğruluğu bağımsız referans çözümler ve edge case testleriyle kontrol etmek.
-- Time Complexity, Space Complexity, State Space Complexity ve benchmark sonuçlarını yorumlamak.
-- Graph-Based Feature Engineering ve point-in-time correctness yaklaşımını anlamak.
-
-## Hedef kitle ve ön koşullar
-
-Eğitim, Senior ve Lead seviyesindeki Data Engineer, Machine Learning Engineer, Data Scientist ve ilgili teknik uzmanlara yöneliktir.
-
-Python koleksiyonları, fonksiyonlar, temel veri yapıları, Big O ve Jupyter Notebook bilgisi önerilir. Önceden Graph Theory veya Dynamic Programming uzmanlığı gerekmez.
 
 ## Technology Stack
 
@@ -81,8 +62,6 @@ docker compose down
 
 ## Eğitim programı
 
-**Süre:** 3 gün, 09:30–16:30; katalog süresi 18 saat (ders araları dahil, öğle arası hariç), net eğitim süresi 15 saat 45 dakika (945 dakika). Günlük 15 dakika sabah, 30 dakika öğleden sonra ve 60 dakika öğle molası planlanır.
-
 | Gün | Modül | LAB / Demo / Capstone | Konu | Süre (dk) |
 |---|---|---|---|---:|
 | 1 | M01 | [LAB 01 — Banking Transaction Network Modeling](labs/day01/lab01_graph_fundamentals.ipynb) · [Instructor Guide](labs/day01/lab01_graph_fundamentals_instructor.md) | Graph representation, BFS, DFS | 65 |
@@ -97,18 +76,6 @@ docker compose down
 | 3 | M10 | [LAB 10 — Advanced Graph DP & Performance Engineering](labs/day03/lab10_advanced_graph_dp_performance.ipynb) · [Instructor Guide](labs/day03/lab10_advanced_graph_dp_performance_instructor.md) | Functional Graph, Cycle + Tree DP, LCA, Multi-Source DP, Profiling | 100 |
 | 3 | M11 | [DEMO 01 — Graph-Based Banking Feature Engineering & Recommendation](labs/day03/demo01_graph_feature_engineering_recommendation.ipynb) · [Instructor Guide](labs/day03/demo01_graph_feature_engineering_recommendation_instructor.md) | Graph Features, Temporal Leakage, Recommendation | 55 |
 | 3 | M12 | CAPSTONE 01 — Banking Graph Intelligence & Optimization Engine | Integrated Graph Analytics & Routing, Code Review | 85 |
-| | | **Toplam** | **10 LAB + 1 Demo + 1 Capstone** | **945** |
 
-Süreler Training Plan v2.2 kapsamındaki esnek sınıf içi teslimat tahminleridir; materyal geliştirme sınırı değildir. Quality-First yaklaşımında Core içerik önceliklidir, Extended içerik katılımcı temposuna göre işlenir, Optional içerik bağımsız çalışmaya ayrılır. Canlı eğitimde tamamlanmayan konular ayrıca kaydedilir; materyal teslimi tek başına öğrenme kazanımının gerçekleştiğini göstermez.
 
-## LAB kullanım yaklaşımı
 
-Notebook'lar `labs/day01/`, `labs/day02/` ve `labs/day03/` dizinlerinde gün bazlı olarak hazırlanacaktır. Her Notebook kendi Business Scenario, Mathematical Modeling, Implementation, Visualization, Controlled Experiments ve Correctness Validation içeriğini taşıyacaktır.
-
-Eğitim sırasında ilgili Notebook'u açın, hücreleri sırayla çalıştırın, deney parametrelerini değiştirin ve sonuçları yorumlayın. Önceki Notebook'ların çalıştırılmış olması gerekmeyecektir.
-
-## Data Policy ve kapsam sınırları
-
-Yalnızca sentetik bankacılık verileri kullanılacaktır. Gerçek müşteri bilgileri, işlem kayıtları, hesap numaraları veya kurumlara ait gizli veriler kullanılmamalıdır.
-
-Risk, maliyet, işlem süresi ve diğer model parametreleri eğitim amaçlıdır. Sonuçlar gerçek finansal karar, regülasyon uyumluluğu veya AML tespiti için doğrulanmış değildir. Proje bir production banking application, başlangıç seviyesi Python eğitimi veya GNN/model training framework'ü değildir.
