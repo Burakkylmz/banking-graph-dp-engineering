@@ -18,6 +18,10 @@ Bankacılık senaryoları üzerinden Graph Algorithms, Dynamic Programming (DP) 
 
 Algoritmaların temel implementasyonları Pure Python ile hazırlanır. Dependency sürümleri `uv.lock` ile yönetilir.
 
+## Veri güvenliği
+
+LAB ve demo çalışmalarında yalnızca sentetik bankacılık verileri kullanılır. Gerçek müşteri bilgileri, işlem kayıtları veya gizli kurumsal veriler eğitim ortamına aktarılmamalıdır. Sentetik deney sonuçları production performansı veya düzenleyici risk modeli doğrulaması olarak değerlendirilmemelidir.
+
 ## Kurulum ve çalıştırma
 
 Repository erişimi olan katılımcılar projeyi aşağıdaki komutlarla indirebilir:
@@ -45,6 +49,8 @@ Terminalde gösterilen JupyterLab bağlantısını tarayıcıda açın. Çalış
 
 Docker Engine ve Docker Compose (Windows/macOS için Docker Desktop) çalışır durumda olmalıdır. Host üzerinde ayrıca Python veya uv kurulması gerekmez.
 
+Host üzerindeki `8888` portu boş olmalıdır. Bu portu kullanan başka bir container veya JupyterLab instance varsa Docker Compose başlatılmadan önce durdurulmalıdır.
+
 ```bash
 docker compose up --build -d
 docker compose logs jupyter
@@ -64,18 +70,15 @@ docker compose down
 
 | Gün | Modül | LAB / Demo / Capstone | Konu | Süre (dk) |
 |---|---|---|---|---:|
-| 1 | M01 | [LAB 01 — Banking Transaction Network Modeling](labs/day01/lab01_graph_fundamentals.ipynb) · [Instructor Guide](labs/day01/lab01_graph_fundamentals_instructor.md) | Graph representation, BFS, DFS | 65 |
-| 1 | M02 | [LAB 02 — Banking Technology Investment Optimization](labs/day01/lab02_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab02_dynamic_programming_instructor.md) | 0/1 Knapsack, Memoization, Tabulation | 65 |
-| 1 | M03 | [LAB 03 — Banking Data Pipeline Dependency Optimization](labs/day01/lab03_dag_dependency_optimization.ipynb) · [Instructor Guide](labs/day01/lab03_dag_dependency_optimization_instructor.md) | DAG, Kahn/DFS, Critical Path, min/max cost, Path Counting | 90 |
-| 1 | M04 | [LAB 04 — Hierarchical Credit Risk Aggregation & Rerooting DP](labs/day01/lab04_tree_dynamic_programming.ipynb) · [Instructor Guide](labs/day01/lab04_tree_dynamic_programming_instructor.md) | Subtree DP, Risk Aggregation, Rerooting, Diameter, MIS, Tree Knapsack | 95 |
-| 2 | M05 | [LAB 05 — Financial Payment Network Optimization](labs/day02/lab05_shortest_path.ipynb) · [Instructor Guide](labs/day02/lab05_shortest_path_instructor.md) | BFS, Dijkstra, Bellman-Ford | 65 |
-| 2 | M06 | [LAB 06 — Hop-Constrained Payment Routing](labs/day02/lab06_hop_constrained_routing.ipynb) · [Instructor Guide](labs/day02/lab06_hop_constrained_routing_instructor.md) | Graph State DP, Hop-Constrained DP | 65 |
-| 2 | M07 | [LAB 07 — Multi-Constraint Payment Routing](labs/day02/lab07_multi_constraint_routing.ipynb) · [Instructor Guide](labs/day02/lab07_multi_constraint_routing_instructor.md) | Multi-Dimensional DP, Dominance Pruning | 95 |
-| 2 | M08 | [LAB 08 — ATM Cash Replenishment & Hamiltonian Path](labs/day02/lab08_bitmask_dynamic_programming.ipynb) · [Instructor Guide](labs/day02/lab08_bitmask_dynamic_programming_instructor.md) | Bitmask DP, Hamiltonian Path, Held-Karp | 90 |
-| 3 | M09 | [LAB 09 — AML Transaction Network Analysis & SCC DP](labs/day03/lab09_scc_condensation_graph_dp.ipynb) · [Instructor Guide](labs/day03/lab09_scc_condensation_graph_dp_instructor.md) | SCC, Condensation Graph, DAG DP | 75 |
-| 3 | M10 | [LAB 10 — Advanced Graph DP & Performance Engineering](labs/day03/lab10_advanced_graph_dp_performance.ipynb) · [Instructor Guide](labs/day03/lab10_advanced_graph_dp_performance_instructor.md) | Functional Graph, Cycle + Tree DP, LCA, Multi-Source DP, Profiling | 100 |
-| 3 | M11 | [DEMO 01 — Graph-Based Banking Feature Engineering & Recommendation](labs/day03/demo01_graph_feature_engineering_recommendation.ipynb) · [Instructor Guide](labs/day03/demo01_graph_feature_engineering_recommendation_instructor.md) | Graph Features, Temporal Leakage, Recommendation | 55 |
+| 1 | M01 | [LAB 01 — Banking Transaction Network Modeling](labs/day01/lab01_graph_fundamentals.ipynb) | Graph representation, BFS, DFS | 65 |
+| 1 | M02 | [LAB 02 — Banking Technology Investment Optimization](labs/day01/lab02_dynamic_programming.ipynb) | 0/1 Knapsack, Memoization, Tabulation | 65 |
+| 1 | M03 | [LAB 03 — Banking Data Pipeline Dependency Optimization](labs/day01/lab03_dag_dependency_optimization.ipynb) | DAG, Kahn/DFS, Critical Path, min/max cost, Path Counting | 90 |
+| 1 | M04 | [LAB 04 — Hierarchical Credit Risk Aggregation & Rerooting DP](labs/day01/lab04_tree_dynamic_programming.ipynb) | Subtree DP, Risk Aggregation, Rerooting, Diameter, MIS, Tree Knapsack | 95 |
+| 2 | M05 | [LAB 05 — Financial Payment Network Optimization](labs/day02/lab05_shortest_path.ipynb) | BFS, Dijkstra, Bellman-Ford | 65 |
+| 2 | M06 | [LAB 06 — Hop-Constrained Payment Routing](labs/day02/lab06_hop_constrained_routing.ipynb) | Graph State DP, Hop-Constrained DP | 65 |
+| 2 | M07 | [LAB 07 — Multi-Constraint Payment Routing](labs/day02/lab07_multi_constraint_routing.ipynb) | Multi-Dimensional DP, Dominance Pruning | 95 |
+| 2 | M08 | [LAB 08 — ATM Cash Replenishment & Hamiltonian Path](labs/day02/lab08_bitmask_dynamic_programming.ipynb) | Bitmask DP, Hamiltonian Path, Held-Karp | 90 |
+| 3 | M09 | [LAB 09 — AML Transaction Network Analysis & SCC DP](labs/day03/lab09_scc_condensation_graph_dp.ipynb) | SCC, Condensation Graph, DAG DP | 75 |
+| 3 | M10 | [LAB 10 — Advanced Graph DP & Performance Engineering](labs/day03/lab10_advanced_graph_dp_performance.ipynb) | Functional Graph, Cycle + Tree DP, LCA, Multi-Source DP, Profiling | 100 |
+| 3 | M11 | [DEMO 01 — Graph-Based Banking Feature Engineering & Recommendation](labs/day03/demo01_graph_feature_engineering_recommendation.ipynb) | Graph Features, Temporal Leakage, Recommendation | 55 |
 | 3 | M12 | CAPSTONE 01 — Banking Graph Intelligence & Optimization Engine | Integrated Graph Analytics & Routing, Code Review | 85 |
-
-
-
